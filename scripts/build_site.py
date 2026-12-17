@@ -235,7 +235,7 @@ def page_about():
 <h2 class="group-title">📚 출처(공공데이터포털)</h2><p class="lead">국세청 세무서별 관할구역(15099881), 국민연금공단 지사 및 상담센터 현황(15010814), 국민건강보험공단 본부 및 지사 현황(15142232), 고용노동부 고용복지플러스센터 현황(15066368), 법무부 출입국관리사무소 현황(15040715), 근로복지공단 본부 및 지사 현황(15049970), 병무청 지방병무청 병역판정검사장 위치 및 관할지역(15062525), 고용노동부 지방노동청(15029545), 국가보훈부 지방청과 지청 관할 지역 정보(15113992)를 사용했습니다. 총 {len(A)}건입니다.</p>
 <h2 class="group-title">🧭 관할 해석 방법</h2><p class="lead">관할구역 문구에서 시군구 이름을 읽어 지역별 페이지에 연결했습니다. 문구에 동·읍·면 단위 제외나 일부 관할이 있는 경우 ‘일부 지역’으로 표시했습니다. 국민연금공단은 지사별 관할 정보가 없어 지사 소재지 기준으로만 연결했고 건강보험공단 일부 출장소는 이름에서 관할 시군을 추정했습니다. 2026년 행정구역 개편(광주·전남 통합, 인천 일부 구 개편 등)으로 데이터마다 구 이름이 다를 수 있습니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">{NOTE} 이 사이트는 민원 접수나 기관 연결을 대행하지 않습니다.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "데이터 설명 — 출처와 관할 해석 방법", "우아민원 데이터 출처(국세청·건강보험·국민연금·고용노동부 등 공공데이터)와 관할구역 해석 방법, 한계.", body, None, [("홈", "/"), ("데이터 설명", "/about/")]), "0.5")
 
@@ -245,7 +245,7 @@ def page_privacy():
 <p class="lead">우아민원(wooaminwon.wooahouse.com, 이하 “서비스”)은 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 24일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아민원 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
